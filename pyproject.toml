@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "extract-company-info"
+version = "0.1.0"
+description = "Web scraper for extracting company information from FSC website using NER"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+aiohttp = "^3.13.2"
+beautifulsoup4 = "^4.14.2"
+gliner = "^0.2.22"
+pydantic = "^2.12.4"
+lxml = "^6.0.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
